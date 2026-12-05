@@ -10,7 +10,6 @@ const Project = ({ projects = [] }) => {
     >
       <div className="max-w-5xl mx-auto">
 
-        {/* Heading */}
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold">
             My <span className="text-blue-500">Projects</span>
@@ -33,7 +32,6 @@ const Project = ({ projects = [] }) => {
               transition duration-300"
             >
 
-              {/* Project Image */}
               <div className="w-full md:w-65 shrink-0">
                 <img
                   src={project.image}
@@ -43,7 +41,7 @@ const Project = ({ projects = [] }) => {
                 />
               </div>
 
-              {/* Project Details */}
+ 
               <div className="flex flex-col flex-1">
 
                 <h3 className="text-2xl font-bold">
@@ -54,7 +52,6 @@ const Project = ({ projects = [] }) => {
                   {project.description}
                 </p>
 
-                {/* Technologies */}
                 <div className="flex flex-wrap gap-2 mt-5">
                   {project.tech?.map((item, i) => (
                     <span
@@ -66,10 +63,7 @@ const Project = ({ projects = [] }) => {
                     </span>
                   ))}
                 </div>
-
-                {/* Project Links */}
                 <div className="flex flex-wrap gap-3 mt-6">
-
                   <a
                     href={project.github}
                     target="_blank"

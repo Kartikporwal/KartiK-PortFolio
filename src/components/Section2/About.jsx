@@ -45,8 +45,6 @@ const About = () => {
             </p>
             </div>
 
-            {/* right side */}
-
             <div className='grid grid-cols-2 gap-6'>
 
               <div className='bg-[#16161d] rounded-2xl p-8 text-center hover:scale-105 transition'>

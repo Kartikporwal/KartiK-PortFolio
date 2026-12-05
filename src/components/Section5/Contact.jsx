@@ -69,9 +69,6 @@ const handleSubmit = async (e) => {
       className="text-white py-24 px-6"
     >
       <div className="max-w-7xl mx-auto">
-
-        {/* Heading */}
-
         <div className="text-center mb-20">
           <h2 className="text-5xl font-bold">
             Contact <span className="text-blue-500">Me</span>
@@ -84,16 +81,11 @@ const handleSubmit = async (e) => {
 
         <div className="grid lg:grid-cols-2 gap-10">
 
-          {/* Left Card */}
-
           <div className="bg-[#16161d] rounded-3xl p-10">
-
             <h3 className="text-3xl font-bold mb-8">
               Let's Connect 🚀
             </h3>
-
             <div className="space-y-6">
-
               <div className="flex items-center gap-5">
                 <Mail className="text-red-700" size={28} />
                 <div>
@@ -112,6 +104,7 @@ const handleSubmit = async (e) => {
                 <div>
                   <p className="text-gray-400">Phone</p>
                   <p>+91 9926351293</p>
+                  <p>+91 9993867409</p>
                 </div>
               </div>
 
@@ -122,10 +115,7 @@ const handleSubmit = async (e) => {
                   <p>Indore, Madhya Pradesh, India</p>
                 </div>
               </div>
-
             </div>
-
-            {/* Social Icons */}
 
             <div className="flex gap-5 mt-12">
 
@@ -159,9 +149,6 @@ const handleSubmit = async (e) => {
             </div>
 
           </div>
-
-          {/* Right Card */}
-
           <div className="bg-[#16161d] rounded-3xl p-10">
 
             <h3 className="text-3xl font-bold mb-8">
